@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StandApp — Portofolio Case Study UI/UX</title>
+  <meta
+    name="description"
+    content="Studi kasus UI/UX StandApp: sistem pengelolaan stand, produk, pengguna, dan katalog menu dengan desain sistem Anchor POS."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#hero">Lewati ke konten utama</a>
+
+  <!-- Sticky Navigation -->
+  <header id="site-header" class="site-header">
+    <div class="container header-inner">
+      <button id="logo-home" class="brand-btn" type="button" aria-label="Kembali ke atas halaman StandApp">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" width="32" height="32" fill="none">
+            <rect width="36" height="36" rx="10" fill="#075056" />
+            <path d="M10 14.5L18 10L26 14.5V23.5C26 24.6 25.1 25.5 24 25.5H12C10.9 25.5 10 24.6 10 23.5V14.5Z" stroke="#E4EEF0" stroke-width="2.2" stroke-linejoin="round" />
+            <path d="M14.5 25.5V19.5H21.5V25.5" stroke="#FF5B04" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </span>
+        <span class="brand-text">StandApp</span>
+      </button>
+
+      <nav class="desktop-nav" aria-label="Navigasi utama">
+        <a class="nav-link" href="#empathize">Empathize</a>
+        <a class="nav-link" href="#define">Define</a>
+        <a class="nav-link" href="#ideate">Ideate</a>
+        <a class="nav-link" href="#prototype">Prototype</a>
+        <a class="nav-link" href="#test">Test</a>
+      </nav>
+
+      <button
+        id="mobile-menu-btn"
+        class="mobile-menu-btn"
+        type="button"
+        aria-label="Buka menu navigasi"
+        aria-expanded="false"
+        aria-controls="mobile-drawer"
+      >
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <line x1="4" y1="7" x2="20" y2="7" />
+          <line x1="4" y1="12" x2="20" y2="12" />
+          <line x1="4" y1="17" x2="20" y2="17" />
+        </svg>
+      </button>
+    </div>
+
+    <nav id="mobile-drawer" class="mobile-drawer" aria-label="Navigasi mobile" hidden>
+      <a class="nav-link" href="#empathize">Empathize</a>
+      <a class="nav-link" href="#define">Define</a>
+      <a class="nav-link" href="#ideate">Ideate</a>
+      <a class="nav-link" href="#prototype">Prototype</a>
+      <a class="nav-link" href="#test">Test</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="hero" class="hero-section">
+      <div class="hero-glow hero-glow-left" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-right" aria-hidden="true"></div>
+
+      <div class="container hero-content">
+        <div class="hero-brand-pill">
+          <span class="pill-dot" aria-hidden="true"></span>
+          <span>UI/UX Case Study · Anchor POS System</span>
+        </div>
+
+        <h1 class="hero-title">StandApp</h1>
+        <p class="hero-tagline">
+          Sistem pengelolaan stand, produk, pengguna, dan katalog menu yang terstruktur, cepat, dan mudah dipantau dalam satu alur kerja.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#prototype">Coba Prototype</a>
+          <a
+            class="btn btn-outline-light"
+            href="https://www.figma.com/design/fAB5qB5m5oBtQgistfGxCc/Ui-Kit-UI---UX_Fiih?node-id=0-1&t=Za5PNOU18MNExmSm-1"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Buka File Figma
+          </a>
+        </div>
+
+        <div class="hero-screens" aria-label="Pratinjau layar utama StandApp">
+          <figure class="hero-screen-card">
+            <img src="assets/screens/Daftar%20Menu.png" alt="Layar Daftar Menu StandApp untuk pengunjung" loading="eager" />
+            <figcaption>01 · Daftar Menu</figcaption>
+          </figure>
+          <figure class="hero-screen-card">
+            <img src="assets/screens/Dashboard.png" alt="Layar Dashboard ringkasan pengelolaan stand StandApp" loading="eager" />
+            <figcaption>05 · Dashboard</figcaption>
+          </figure>
+          <figure class="hero-screen-card">
+            <img src="assets/screens/Manajemen%20Produk.png" alt="Layar Manajemen Produk StandApp" loading="eager" />
+            <figcaption>08 · Manajemen Produk</figcaption>
+          </figure>
+          <figure class="hero-screen-card">
+            <img src="assets/screens/Detail%20Menu.png" alt="Layar Detail Menu StandApp" loading="eager" />
+            <figcaption>02 · Detail Menu</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Project Overview -->
+    <section id="overview" class="section section-grid">
+      <div class="container">
+        <div class="overview-intro reveal">
+          <h2 class="section-headline">Rapi, Terpantau, Siap Layani.</h2>
+          <p class="lead-text">
+            <strong>StandApp</strong> dirancang untuk membantu pengelola stand dan pelaku UMKM mengendalikan stok produk, cabang stand, akses staf, sekaligus menampilkan katalog menu publik yang bersih tanpa antarmuka yang penuh sesak.
+          </p>
+        </div>
+
+        <div class="grid-2 meta-grid reveal">
+          <article class="card meta-card">
+            <span class="meta-label">Cakupan Proyek</span>
+            <h3 class="meta-value">11 Layar &amp; 3 Alur Utama</h3>
+            <p class="card-text">Mencakup katalog pengunjung publik, alur autentikasi pengelola, serta panel operasional Dashboard, User, Produk, dan Stand.</p>
+          </article>
+          <article class="card meta-card">
+            <span class="meta-label">Tools &amp; Sistem Visual</span>
+            <h3 class="meta-value">Figma · Anchor POS · HTML/CSS/JS</h3>
+            <p class="card-text">Dibangun menggunakan UI Kit Anchor POS (#075056, #FF5B04, #16232A, #E4EEF0) dengan tipografi Inter.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kenapa StandApp & Design Goals -->
+    <section class="section section-dark">
+      <div class="container grid-2 align-start">
+        <div class="reveal">
+          <h2 class="section-title-left light-text">Kenapa StandApp?</h2>
+          <div class="underline-bar"></div>
+          <p class="dark-copy">
+            Banyak pengelola kios dan stand UMKM masih mencatat stok barang serta data cabang secara manual di buku atau lembar terpisah. Akibatnya, jumlah stok sering tidak sinkron, pembaruan harga memakan waktu, dan staf kesulitan melacak stand mana yang perlu pengisian ulang.
+          </p>
+          <p class="dark-copy">
+            StandApp memisahkan <strong>katalog menu publik</strong> yang ringan bagi pelanggan dari <strong>panel pengelolaan terpadu</strong> bagi manajer operasional dan staf stand.
+          </p>
+        </div>
+
+        <aside class="glass-dark-card reveal">
+          <h3 class="card-heading-light">Design Goals</h3>
+          <ul class="goals-list">
+            <li>
+              <span class="goal-badge">1</span>
+              <div>
+                <strong>Clarity First</strong>
+                <p>Menyajikan metrik kunci seperti total stand, produk aktif, dan status stok dengan hierarki visual yang langsung terbaca.</p>
+              </div>
+            </li>
+            <li>
+              <span class="goal-badge">2</span>
+              <div>
+                <strong>Unified Stand Control</strong>
+                <p>Menyatukan pengelolaan pengguna, katalog produk, dan lokasi stand dalam satu navigasi sidebar yang konsisten.</p>
+              </div>
+            </li>
+            <li>
+              <span class="goal-badge">3</span>
+              <div>
+                <strong>Anchor POS Identity</strong>
+                <p>Memanfaatkan kontras Deep Teal (#075056) dan Vibrant Orange (#FF5B04) pada latar bersih (#E4EEF0) agar nyaman dipakai harian.</p>
+              </div>
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 1. Empathize -->
+    <section id="empathize" class="section section-grid">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">1. Empathize</h2>
+          <div class="underline-bar centered"></div>
+          <p class="section-subtitle">
+            Memahami keseharian pelaku usaha kelontong dan pengelola stand dalam mencatat stok, melayani pembeli, dan menyinkronkan data operasional.
+          </p>
+        </div>
+
+        <div class="grid-2 reveal">
+          <article class="card">
+            <div class="card-header-row">
+              <span class="tag tag-primary">User Persona · Figma 16-331</span>
+              <span class="tag tag-neutral">Kota Madiun</span>
+            </div>
+            <h3 class="card-title">Nur Buawanati (49 Tahun)</h3>
+            <p class="card-text">
+              <strong>Peran:</strong> Penjual toko kelontong &amp; pengelola usaha UMKM harian. Membutuhkan pencatatan stok yang cepat, harga yang jelas, dan alur pengelolaan yang mudah dipahami tanpa istilah teknis rumit.
+            </p>
+            <ul class="bullet-list">
+              <li><strong>Pengunjung Katalog:</strong> Melihat daftar menu &amp; detail harga sebelum menuju layar login pengelola.</li>
+              <li><strong>Manajer Operasional:</strong> Memantau performa stand, menambah akun staf, serta mengatur daftar cabang.</li>
+              <li><strong>Staf / Kasir Stand:</strong> Memperbarui stok produk dan memeriksa ketersediaan item di tiap stand.</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="card-header-row">
+              <span class="tag tag-secondary">User Journey Map · Figma 16-389</span>
+              <span class="tag tag-neutral">5 Tahap</span>
+            </div>
+            <h3 class="card-title">Temuan Utama Perjalanan Pengguna</h3>
+            <ul class="journey-list">
+              <li><strong>1. Awareness &amp; Engagement:</strong> Menjawab kebutuhan pembeli secara ramah; kendala pada margin tipis &amp; kejelasan harga.</li>
+              <li><strong>2. Operations &amp; Inventory:</strong> Mengelola stok FIFO &amp; bagi tugas; kesulitan saat input ratusan barang manual.</li>
+              <li><strong>3. Support &amp; Loyalty:</strong> Menangani keluhan lewat banyak kanal; sering terjadi <em>stock mismatch</em> dengan stok fisik.</li>
+              <li><strong>4. Marketing &amp; Upselling:</strong> Menawarkan produk baru di kasir &amp; grup warga; perlu validasi bukti &amp; data rapi.</li>
+              <li><strong>5. Friction &amp; Pain Points:</strong> Rekap stok manual yang menyita waktu dan lambatnya pemantauan laporan harian.</li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- Interactive Figma Embed + Offline Summary Switcher -->
+        <div class="board-panel reveal">
+          <div class="board-toolbar">
+            <div class="tab-group" data-embed-switcher="empathize" role="tablist" aria-label="Pilih papan riset Empathize">
+              <button class="tab-btn is-active" type="button" data-node="16-331" data-label="User Persona — Nur Buawanati" role="tab" aria-selected="true">
+                User Persona (16-331)
+              </button>
+              <button class="tab-btn" type="button" data-node="16-389" data-label="User Journey Map — Nur Buanawati" role="tab" aria-selected="false">
+                User Journey Map (16-389)
+              </button>
+            </div>
+            <div class="board-actions">
+              <button class="btn-sm btn-ghost" type="button" data-board-toggle="empathize">Mode Ringkas Offline</button>
+              <a
+                id="empathize-external"
+                class="btn-sm btn-outline"
+                href="https://www.figma.com/design/fAB5qB5m5oBtQgistfGxCc/Ui-Kit-UI---UX_Fiih?node-id=16-331"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Buka di Figma
+              </a>
+            </div>
+          </div>
+
+          <div id="empathize-frame-wrap" class="embed-frame-wrap">
+            <iframe
+              id="empathize-frame"
+              title="Figma User Persona StandApp"
+              src="https://www.figma.com/embed?embed_host=share&url=https://www.figma.com/design/fAB5qB5m5oBtQgistfGxCc/Ui-Kit-UI---UX_Fiih?node-id=16-331"
+              loading="lazy"
+              allowfullscreen
+            ></iframe>
+          </div>
+
+          <div id="empathize-fallback" class="offline-fallback" hidden>
+            <h4 id="empathize-fallback-title">Ringkasan Persona: Nur Buawanati (49 Tahun · Madiun)</h4>
+            <p>
+              Sebagai pemilik toko kelontong, Bu Nur menghadapi tiga hambatan utama: input data produk yang rumit saat stok banyak, ketidaksesuaian catatan stok dengan kondisi asli (<em>stock mismatch</em>), serta proses rekap manual. Peluang solusi yang diangkat ke dalam desain StandApp meliputi integrasi kasir &amp; daftar produk, pembaruan stok real-time, serta pengelompokan menu yang mudah dipindai.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Define -->
+    <section id="define" class="section section-neutral">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">2. Define</h2>
+          <div class="underline-bar centered"></div>
+          <p class="section-subtitle">
+            Merumuskan inti permasalahan operasional stand dari hasil empati pengguna ke dalam fokus desain StandApp.
+          </p>
+        </div>
+
+        <div class="grid-2 reveal">
+          <article class="card">
+            <span class="tag tag-primary">Problem Statement</span>
+            <h3 class="card-title">Masalah Inti Pengelolaan Stand</h3>
+            <p class="card-text">
+              Pelaku usaha dan pengelola stand membutuhkan sistem terpadu untuk mengelola daftar stand, katalog menu, stok produk, dan akses staf secara akurat. Pencatatan manual serta tampilan yang tidak terstruktur menyebabkan selisih stok, lambatnya pembaruan data, dan kebingungan antara tampilan publik dengan panel pengelola.
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="tag tag-secondary">How Might We</span>
+            <h3 class="card-title">Pertanyaan Penentu Solusi</h3>
+            <ol class="numbered-list">
+              <li>Bagaimana kita menyederhanakan proses tambah, lihat, dan ubah data stand, produk, serta pengguna dalam satu panel yang konsisten?</li>
+              <li>Bagaimana kita menyajikan ringkasan kinerja stand, stok aktif, dan pembaruan terakhir agar langsung terbaca di Dashboard?</li>
+              <li>Bagaimana kita memisahkan halaman katalog menu pengunjung dari panel pengelolaan admin agar alur tetap ringan?</li>
+            </ol>
+          </article>
+        </div>
+
+        <article class="card full-width-card reveal">
+          <div class="card-header-row">
+            <span class="tag tag-primary">Prioritas Solusi (MVP)</span>
+          </div>
+          <h3 class="card-title">Fokus Fitur Utama StandApp</h3>
+          <div class="priority-grid">
+            <div class="priority-item">
+              <span class="priority-badge">Prioritas 1</span>
+              <h4>Dashboard Ringkasan Real-Time</h4>
+              <p>Menampilkan kartu total stand, produk aktif, jumlah pengguna, grafik kinerja stand, produk terlaris, dan informasi laporan.</p>
+            </div>
+            <div class="priority-item">
+              <span class="priority-badge">Prioritas 2</span>
+              <h4>Manajemen Stand, Produk &amp; User</h4>
+              <p>Tabel ringkas dengan indikator stok berwarna serta halaman form terpisah untuk detail/penambahan data.</p>
+            </div>
+            <div class="priority-item">
+              <span class="priority-badge">Prioritas 3</span>
+              <h4>Katalog Menu &amp; Detail Publik</h4>
+              <p>Halaman depan bersih berisi kartu produk kopi &amp; pastry beserta tombol akses cepat menuju Login pengelola.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3. Ideate -->
+    <section id="ideate" class="section section-grid">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">3. Ideate</h2>
+          <div class="underline-bar centered"></div>
+          <p class="section-subtitle">
+            Menerjemahkan solusi menjadi diagram alur sistem, sketsa awal, 11 langkah User Flow, dan sistem desain Anchor POS.
+          </p>
+        </div>
+
+        <!-- 3.1 Flowchart -->
+        <div class="ideate-block reveal">
+          <div class="ideate-head">
+            <div>
+              <span class="step-pill">01 · Flowchart Sistem</span>
+              <h3>Arsitektur Navigasi Aplikasi</h3>
+              <p class="card-text">
+                Memetakan jalur dari <em>Landingpage Menu</em> menuju <em>Welcome Log In / Register</em>, lalu masuk ke <em>Dashboard Page</em> (grafik analitik, statistik, informasi terkini) dan tiga modul pengelolaan utama: Pengguna, Produk, dan Stand.
+              </p>
+            </div>
+            <div class="board-actions">
+              <button class="btn-sm btn-ghost" type="button" data-board-toggle="flowchart">Mode Ringkas</button>
+              <a class="btn-sm btn-outline" href="https://www.figma.com/design/fAB5qB5m5oBtQgistfGxCc/Ui-Kit-UI---UX_Fiih?node-id=41-2508" target="_blank" rel="noopener noreferrer">Buka Frame</a>
+            </div>
+          </div>
+          <div id="flowchart-frame-wrap" class="embed-frame-wrap">
+            <iframe
+              title="Flowchart Sistem StandApp"
+              src="https://www.figma.com/embed?embed_host=share&url=https://www.figma.com/design/fAB5qB5m5oBtQgistfGxCc/Ui-Kit-UI---UX_Fiih?node-id=41-2508"
+              loading="lazy"
+              allowfullscreen
+            ></iframe>
+          </div>
+          <div id="flowchart-fallback" class="offline-fallback" hidden>
+            <div class="flow-chain">
+              <span>Landingpage Menu</span><span class="arrow">→</span>
+              <span>Login / Register</span><span class="arrow">→</span>
+              <span>Dashboard Analitik</span><span class="arrow">→</span>
+              <span>Manajemen User / Produk / Stand</span><span class="arrow">→</span>
+              <span>Form Tambah &amp; Detail Data</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3.2 Low-Fidelity Wireframe -->
+        <div class="ideate-block reveal">
+          <div class="ideate-head">
+            <div>
+              <span class="step-pill">02 · Low-Fidelity Wireframe</span>
+              <h3>Sketsa Kertas Awal (Daffa Hafist AK.)</h3>
+              <p class="card-text">
+                Sketsa tangan awal merancang tata letak <em>Login Page</em>, <em>Ringkasan Page</em> (grafik garis dan diagram lingkaran), tabel <em>Manajemen Produk &amp; User</em>, serta tampilan <em>Katalog &amp; Detail Produk</em>.
+              </p>
+            </div>
+            <div class="board-actions">
+              <button class="btn-sm btn-ghost" type="button" data-board-toggle="wireframe">Mode Ringkas</button>
+              <a class="btn-sm btn-outline" href="https://www.figma.com/design/fAB5qB5m5oBtQgistfGxCc/Ui-Kit-UI---UX_Fiih?node-id=41-2517" target="_blank" rel="noopener noreferrer">Buka Frame</a>
+            </div>
+          </div>
+          <div id="wireframe-frame-wrap" class="embed-frame-wrap">
+            <iframe
+              title="Sketsa Wireframe StandApp"
+              src="https://www.figma.com/embed?embed_host=share&url=https://www.figma.com/design/fAB5qB5m5oBtQgistfGxCc/Ui-Kit-UI---UX_Fiih?node-id=41-2517"
+              loading="lazy"
+              allowfullscreen
+            ></iframe>
+          </div>
+          <div id="wireframe-fallback" class="offline-fallback" hidden>
+            <p><strong>Daftar Sketsa Kertas:</strong> Login &amp; Registrasi · Ringkasan Dashboard (Line &amp; Pie Chart) · Manajemen Produk (ID, Nama, Stok, Harga) · Manajemen User · Katalog Produk ("Jualan kita") · Detail Produk.</p>
+          </div>
+        </div>
+
+        <!-- 3.3 User Flow & Jalur Pengelolaan -->
+        <div class="ideate-block reveal">
+          <div class="ideate-head">
+            <div>
+              <span class="step-pill">03 · User Flow &amp; Jalur Pengelolaan</span>
+              <h3>11 Layar &amp; Objective Tiap Halaman</h3>
+              <p class="card-text">
+                Setiap layar pada papan <code>StandApp — USER FLOW</code> (<code>38-1768</code>) dan <code>Jalur pengelolaan</code> (<code>38-2159</code>) dipetakan dengan tujuan pengguna dan elemen wajibnya.
+              </p>
+            </div>
+            <div class="board-actions">
+              <button class="btn-sm btn-ghost" type="button" data-board-toggle="userflow">Mode Ringkas</button>
+              <a class="btn-sm btn-outline" href="https://www.figma.com/design/fAB5qB5m5oBtQgistfGxCc/Ui-Kit-UI---UX_Fiih?node-id=38-1768" target="_blank" rel="noopener noreferrer">Buka Frame</a>
+            </div>
+          </div>
+          <div id="userflow-frame-wrap" class="embed-frame-wrap">
+            <iframe
+              title="User Flow StandApp"
+              src="https://www.figma.com/embed?embed_host=share&url=https://www.figma.com/design/fAB5qB5m5oBtQgistfGxCc/Ui-Kit-UI---UX_Fiih?node-id=38-1768"
+              loading="lazy"
+              allowfullscreen
+            ></iframe>
+          </div>
+          <div id="userflow-fallback" class="offline-fallback" hidden>
+            <ol class="flow-steps-grid">
+              <li><strong>01 Home:</strong> Daftar Menu &amp; tombol Masuk</li>
+              <li><strong>02 Detail Menu:</strong> Nama, harga, gambar &amp; kembali</li>
+              <li><strong>03 Login:</strong> Email, kata sandi &amp; registrasi</li>
+              <li><strong>04 Registrasi:</strong> Pembuatan akun pengelola baru</li>
+              <li><strong>05 Dashboard:</strong> Statistik terkini &amp; navigasi sidebar</li>
+              <li><strong>06 Manajemen User:</strong> Tabel daftar &amp; tambah pengguna</li>
+              <li><strong>07 Data Pengguna:</strong> Form nama, jabatan, telp &amp; alamat</li>
+              <li><strong>08 Manajemen Produk:</strong> Tabel daftar, harga &amp; stok</li>
+              <li><strong>09 Data Produk:</strong> Form detail &amp; deskripsi produk</li>
+              <li><strong>10 Manajemen Stand:</strong> Tabel lokasi &amp; daftar stand</li>
+              <li><strong>11 Data Stand:</strong> Form detail stand &amp; alamat</li>
+            </ol>
+          </div>
+        </div>
+
+        <!-- 3.4 UI Kit Anchor POS -->
+        <div class="ideate-block reveal">
+          <div class="ideate-head">
+            <div>
+              <span class="step-pill">04 · UI Kit &amp; Design System</span>
+              <h3>Anchor POS System</h3>
+              <p class="card-text">
+                Sistem desain konsisten menggunakan tipografi <strong>Inter</strong> (Headline, Body, Label), variasi tombol (Primary, Secondary, Inverted, Outlined), kolom pencarian, serta 4 warna inti berkarakter.
+              </p>
+            </div>
+            <div class="board-actions">
+              <button class="btn-sm btn-ghost" type="button" data-board-toggle="uikit">Tampilkan Figma Live</button>
+              <a class="btn-sm btn-outline" href="https://www.figma.com/design/fAB5qB5m5oBtQgistfGxCc/Ui-Kit-UI---UX_Fiih?node-id=41-2515" target="_blank" rel="noopener noreferrer">Buka Frame</a>
+            </div>
+          </div>
+
+          <div class="token-swatch-row">
+            <div class="swatch-card">
+              <span class="swatch-color" style="background:#075056"></span>
+              <div><strong>Primary</strong><code>#075056</code></div>
+            </div>
+            <div class="swatch-card">
+              <span class="swatch-color" style="background:#FF5B04"></span>
+              <div><strong>Secondary</strong><code>#FF5B04</code></div>
+            </div>
+            <div class="swatch-card">
+              <span class="swatch-color" style="background:#16232A"></span>
+              <div><strong>Tertiary</strong><code>#16232A</code></div>
+            </div>
+            <div class="swatch-card">
+              <span class="swatch-color swatch-border" style="background:#E4EEF0"></span>
+              <div><strong>Neutral</strong><code>#E4EEF0</code></div>
+            </div>
+          </div>
+
+          <div id="uikit-fallback" class="uikit-preview-box">
+            <img src="assets/figma/ui-kit-anchor-pos.png" alt="UI Kit Anchor POS StandApp dengan palet warna, tipografi Inter, dan komponen" loading="lazy" />
+          </div>
+
+          <div id="uikit-frame-wrap" class="embed-frame-wrap" hidden>
+            <iframe
+              title="UI Kit Anchor POS di Figma"
+              src="https://www.figma.com/embed?embed_host=share&url=https://www.figma.com/design/fAB5qB5m5oBtQgistfGxCc/Ui-Kit-UI---UX_Fiih?node-id=41-2515"
+              loading="lazy"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Prototype -->
+    <section id="prototype" class="section section-primary">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title light-text">4. Prototype</h2>
+          <div class="underline-bar centered"></div>
+          <p class="section-subtitle light-muted">
+            Jelajahi seluruh 11 layar High-Fidelity StandApp secara interaktif—mulai dari katalog menu pengunjung, login, hingga dashboard dan formulir pengelolaan data.
+          </p>
+        </div>
+
+        <div class="proto-explorer reveal">
+          <div class="proto-topbar">
+            <div id="proto-filters" class="proto-filters" role="group" aria-label="Filter kategori layar prototipe">
+              <button class="filter-btn is-active" type="button" data-filter="all">Semua (11)</button>
+              <button class="filter-btn" type="button" data-filter="pengunjung">Pengunjung (2)</button>
+              <button class="filter-btn" type="button" data-filter="auth">Autentikasi (2)</button>
+              <button class="filter-btn" type="button" data-filter="admin">Panel Pengelola (7)</button>
+            </div>
+            <div class="proto-nav-arrows">
+              <button id="proto-prev" class="arrow-btn" type="button" aria-label="Layar sebelumnya">← Sebelumnya</button>
+              <button id="proto-next" class="arrow-btn" type="button" aria-label="Layar berikutnya">Berikutnya →</button>
+            </div>
+          </div>
+
+          <div class="proto-workspace">
+            <div class="proto-stage-wrap">
+              <button id="proto-zoom-btn" class="proto-stage-btn" type="button" aria-label="Perbesar tampilan layar prototipe">
+                <img id="proto-stage-img" src="assets/screens/Daftar%20Menu.png" alt="Layar Daftar Menu StandApp" />
+                <span class="zoom-hint">Klik untuk perbesar</span>
+              </button>
+            </div>
+
+            <aside class="proto-info-card">
+              <span id="proto-stage-step" class="proto-step-tag">01 / Pengunjung</span>
+              <h3 id="proto-stage-title" class="proto-title">Daftar Menu</h3>
+              <p id="proto-stage-objective" class="proto-objective">
+                Pengunjung dapat melihat daftar menu favorit (kopi &amp; pastry) beserta harga sebelum masuk ke akun pengelola.
+              </p>
+              <div class="proto-toc-wrap">
+                <span class="proto-toc-label">Elemen Utama (Table of Content):</span>
+                <ul id="proto-stage-toc" class="proto-toc-list"></ul>
+              </div>
+              <a
+                class="btn btn-secondary proto-figma-link"
+                href="https://www.figma.com/design/fAB5qB5m5oBtQgistfGxCc/Ui-Kit-UI---UX_Fiih?node-id=38-1768"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Lihat User Flow di Figma
+              </a>
+            </aside>
+          </div>
+
+          <div id="proto-thumbs" class="proto-thumbs" aria-label="Daftar thumbnail layar prototipe"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Test -->
+    <section id="test" class="section section-grid">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">5. Test</h2>
+          <div class="underline-bar centered"></div>
+          <p class="section-subtitle">
+            Evaluasi kemudahan penggunaan alur StandApp dari sisi pengunjung hingga pengelola stand menggunakan skenario berbasis tugas.
+          </p>
+        </div>
+
+        <div class="grid-test reveal">
+          <article class="card tester-card">
+            <figure class="tester-photo-wrap">
+              <img
+                class="tester-photo"
+                src="assets/usertest.jpg"
+                alt="Dokumentasi pengujian langsung prototipe StandApp oleh responden"
+                loading="lazy"
+              />
+            </figure>
+            <span class="tag tag-primary">Profil Penguji</span>
+            <h3 class="card-title">Responden Uji — Mahasiswa</h3>
+            <p class="card-text">Melakukan uji coba langsung 5 skenario utama StandApp di laptop—dari katalog menu, login pengelola, hingga pengelolaan data stand &amp; produk.</p>
+            <hr class="card-divider" />
+            <h4 class="sub-heading">Metode Pengujian</h4>
+            <p class="card-text">
+              <em>Qualitative Task-Based Usability Testing</em> dengan 5 skenario tugas inti disertai wawancara singkat pasca-pengujian.
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="tag tag-secondary">Hasil Pengujian Task</span>
+            <h3 class="card-title">Ringkasan 5 Skenario Utama StandApp</h3>
+            <div class="table-wrap">
+              <table class="test-table">
+                <thead>
+                  <tr>
+                    <th>No</th>
+                    <th>Skenario Tugas</th>
+                    <th>Layar Terkait</th>
+                    <th>Status</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>1</td>
+                    <td>Mencari menu kopi &amp; memeriksa harga pada detail produk</td>
+                    <td>Daftar Menu → Detail Menu</td>
+                    <td><span class="status-pass">Berhasil</span></td>
+                  </tr>
+                  <tr>
+                    <td>2</td>
+                    <td>Masuk atau mendaftarkan akun pengelola baru</td>
+                    <td>Login → Registrasi</td>
+                    <td><span class="status-pass">Berhasil</span></td>
+                  </tr>
+                  <tr>
+                    <td>3</td>
+                    <td>Membaca ringkasan total stand, produk aktif &amp; kinerja mingguan</td>
+                    <td>Dashboard</td>
+                    <td><span class="status-pass">Berhasil</span></td>
+                  </tr>
+                  <tr>
+                    <td>4</td>
+                    <td>Mengecek stok produk rendah &amp; membuka form tambah produk</td>
+                    <td>Manajemen Produk → Data Produk</td>
+                    <td><span class="status-pass">Berhasil</span></td>
+                  </tr>
+                  <tr>
+                    <td>5</td>
+                    <td>Meninjau daftar stand dan menambah data pengguna baru</td>
+                    <td>Manajemen Stand / User → Data</td>
+                    <td><span class="status-pass">Berhasil</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+        </div>
+
+        <div class="grid-2 reveal" style="margin-top: 2rem;">
+          <article class="card">
+            <span class="tag tag-primary">Feedback Pengguna</span>
+            <h3 class="card-title">Tanggapan Setelah Mencoba Alur</h3>
+            <blockquote class="quote-box">
+              “Tampilan Dashboard langsung menampilkan angka stand dan stok yang menipis dengan warna jelas, jadi tidak perlu buka catatan terpisah lagi.”
+            </blockquote>
+            <blockquote class="quote-box">
+              “Pemisahan halaman menu depan dan panel admin bikin pelanggan tidak bingung, dan tombol kembali di halaman detail gampang ditemukan.”
+            </blockquote>
+          </article>
+
+          <article class="card">
+            <span class="tag tag-secondary">Perbaikan &amp; Kesimpulan</span>
+            <h3 class="card-title">Iterasi Desain (Before → After)</h3>
+            <ul class="bullet-list">
+              <li><strong>Before:</strong> Data produk hanya berupa tabel teks seragam tanpa penanda stok kritis.</li>
+              <li><strong>After:</strong> Penambahan badge warna stok (biru aman, kuning sedang, merah menipis seperti <code>3 cup</code>) dan ringkasan target kinerja di Dashboard.</li>
+              <li><strong>Kesimpulan:</strong> Desain StandApp dengan sistem warna Anchor POS berhasil menyederhanakan alur pengelolaan stand, produk, dan pengguna secara cepat serta mudah dipelajari.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Creator Profile -->
+    <section id="creator" class="section section-creator">
+      <div class="container">
+        <div class="creator-card reveal">
+          <div class="creator-avatar" aria-hidden="true">DH</div>
+          <div class="creator-meta">
+            <span class="tag tag-primary">Creator Profile</span>
+            <h2 class="creator-name">Daffa Hafist Atha Kuncoro</h2>
+            <p class="creator-id">NIM 254311025 · Tugas Akhir UI/UX — StandApp</p>
+            <div class="creator-links">
+              <a
+                class="social-pill"
+                href="https://github.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Profil GitHub Daffa Hafist Atha Kuncoro"
+              >
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2C6.48 2 2 6.58 2 12.23c0 4.52 2.87 8.35 6.84 9.7.5.1.68-.22.68-.48 0-.24-.01-1.03-.01-1.87-2.78.62-3.37-1.21-3.37-1.21-.45-1.18-1.11-1.49-1.11-1.49-.91-.64.07-.63.07-.63 1 .07 1.53 1.05 1.53 1.05.9 1.57 2.35 1.12 2.92.85.09-.66.35-1.12.63-1.37-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.27 2.75 1.05A9.35 9.35 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.32 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.8-4.57 5.06.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.59.69.48A10.22 10.22 0 0 0 22 12.23C22 6.58 17.52 2 12 2Z" />
+                </svg>
+                <span>GitHub</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-credit">Designed for UI/UX Final Project — StandApp · Daffa Hafist Atha Kuncoro</p>
+      <div class="footer-watermark" aria-hidden="true">StandApp</div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox-modal" class="lightbox-modal" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption" hidden>
+    <div class="lightbox-backdrop" data-close-lightbox></div>
+    <div class="lightbox-dialog">
+      <button id="lightbox-close" class="lightbox-close" type="button" aria-label="Tutup pratinjau layar">✕</button>
+      <img id="lightbox-img" src="" alt="" />
+      <p id="lightbox-caption" class="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
